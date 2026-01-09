@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Acceso protegido</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f6f8;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .login-box {
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            width: 300px;
+            text-align: center;
+        }
+
+        input {
+            width: 100%;
+            padding: 10px;
+            margin-top: 15px;
+            font-size: 16px;
+        }
+
+        button {
+            margin-top: 20px;
+            width: 100%;
+            padding: 10px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        .error {
+            color: red;
+            margin-top: 15px;
+            display: none;
+        }
+    </style>
+</head>
+<body>
+
+<div class="login-box">
+    <h2>Presencia Operativa</h2> 
+    <input type="password" id="password" placeholder="Contraseña">
+    <button onclick="checkPassword()">Ingresar</button>
+    <div id="error" class="error">Contraseña incorrecta</div>
+</div>
+
+<script>
+    function checkPassword() {
+        const correctPassword = "22082104"; 
+        const input = document.getElementById("password").value;
+
+        if (input === correctPassword) {
+            window.location.href = "https://docs.google.com/spreadsheets/d/1a9_RXjRoFjiehRcDUXQ3mcdUCZQOEUkePEQVfIou1mc/edit?gid=0#gid=0";
+        } else {
+            document.getElementById("error").style.display = "block";
+        }
+    }
+</script>
+
+</body>
+</html>
